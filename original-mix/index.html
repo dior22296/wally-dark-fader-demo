@@ -29,6 +29,16 @@
   booking steps (01 Choose a Time → 02 Book on Square → 03 Square
   Confirms), and the service step line (Cut → Hot Towel → Enhancement).
   Design, photos and copy otherwise remain the original demo.
+
+  V2 NOTE (2026-11-29): original-mix v2 — the Clinic Map reel's FULL
+  automation system (the dental map's seven agents + morning page)
+  tailored to Paul's one-chair shop, added as its own section,
+  "The System Behind the Chair" (agents A1–A7 + Paul's Morning
+  Page), right after The Map band. The Front Desk agent (A1) is
+  wired live into this page's chat widget; the other agents are
+  described as the system they are, with their booking actions
+  running through Square / tel / Instagram links, as marked.
+  Blueprint: AUTOMATIONS.md in this folder (internal, not linked).
   ============================================================
 -->
 <html lang="en">
@@ -247,6 +257,24 @@
   .mapcard ul { list-style:none; }
   .mapcard li { font-size:13.5px; color:var(--mut); line-height:1.55; padding:6px 0 6px 17px; position:relative; border-top:1px dashed #232323; }
   .mapcard li::before { content:''; position:absolute; left:0; top:12px; width:8px; height:8px; background:var(--acc); border-radius:2px; }
+
+  /* the system (automation layer — agents A1–A7 + morning page) */
+  .mapcard .livetag { display:inline-block; font-size:10.5px; font-weight:bold; letter-spacing:.16em; text-transform:uppercase;
+    color:var(--acc2); border:1px solid var(--acc-dk); border-radius:999px; padding:4px 10px; margin:0 0 12px; background:rgba(201,162,39,.08); }
+  .mapcard .clink { display:inline-block; margin-top:13px; font-size:13px; font-weight:bold; color:var(--acc2);
+    text-decoration:none; letter-spacing:.04em; }
+  .mapcard .clink:hover { color:#fff; }
+  .mapcard button.clink { background:none; border:none; font-family:inherit; cursor:pointer; padding:0; text-align:left; }
+  .morning { margin-top:16px; background:linear-gradient(180deg,#121212,#0c0c0c); border:1px solid var(--acc-dk);
+    border-radius:14px; padding:24px 22px; display:grid; grid-template-columns:230px 1fr; gap:22px; align-items:center; }
+  @media (max-width:760px){ .morning{ grid-template-columns:1fr; } }
+  .morning .mnum { display:block; font-family:Georgia,serif; font-size:32px; font-weight:900; line-height:1; color:var(--acc2); margin-bottom:8px; }
+  .morning h3 { font-size:15px; letter-spacing:.13em; text-transform:uppercase; margin-bottom:8px; line-height:1.35; }
+  .morning .mp { font-size:13.5px; color:var(--mut); line-height:1.55; }
+  .morning .mitems { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:16px; }
+  .morning .mitem { border-top:2px solid var(--acc); padding-top:10px; }
+  .morning .mitem b { display:block; font-family:Georgia,serif; font-size:15.5px; margin-bottom:4px; }
+  .morning .mitem span { display:block; font-size:13px; color:var(--mut); line-height:1.55; }
 
   /* service step line */
   .stepline { display:flex; align-items:center; gap:9px; flex-wrap:wrap; margin:0 0 16px; }
@@ -623,6 +651,97 @@
   </div>
 </section>
 
+<!-- ================= THE SYSTEM (AUTOMATIONS) ================= -->
+<section id="system">
+  <p class="eyebrow">The Automations · Always On</p>
+  <h2>The System Behind <span class="gd">the Chair</span></h2>
+  <div class="divider"></div>
+  <p class="sub">Paul cuts the hair — the system handles everything around the cut. Seven quiet agents work the phones, the calendar and the follow-ups, each with its job written down, so no call, no client and no hour of chair time ever slips.</p>
+  <div class="mapgrid">
+    <div class="mapcard">
+      <span class="mnum">A1</span>
+      <h3>The Front Desk</h3>
+      <ul>
+        <li>Answers calls, texts &amp; DMs when the shop is closed — or Paul's mid-cut</li>
+        <li>Checks Square for open times and sends the booking link</li>
+        <li>Confirms the appointment by text, on the spot</li>
+      </ul>
+      <span class="livetag">Live on this page</span><br>
+      <button type="button" class="clink openchat">Try it — ask the front desk →</button>
+    </div>
+    <div class="mapcard">
+      <span class="mnum">A2</span>
+      <h3>The Rebook</h3>
+      <ul>
+        <li>A fade grows out in weeks, not months</li>
+        <li>Messages every client who's due for a fresh cut</li>
+        <li>Books them back in straight from the reply</li>
+      </ul>
+      <a class="clink" href="https://squareup.com/appointments/book/170291A6Y98BN" target="_blank" rel="noopener">Book on Square →</a>
+    </div>
+    <div class="mapcard">
+      <span class="mnum">A3</span>
+      <h3>No-Shows &amp; Gaps</h3>
+      <ul>
+        <li>A missed slot gets a follow-up within the hour</li>
+        <li>The open chair is offered straight to the waitlist</li>
+        <li>No hour of chair time sits empty for long</li>
+      </ul>
+      <a class="clink" href="https://squareup.com/appointments/book/170291A6Y98BN" target="_blank" rel="noopener">Book on Square →</a>
+    </div>
+    <div class="mapcard">
+      <span class="mnum">A4</span>
+      <h3>Plain Words</h3>
+      <ul>
+        <li>Ask about the service, get it plain — the cut, the hot towel, the enhancement</li>
+        <li>One hour, $45, booked on Square. No fine print</li>
+        <li>Haven't booked in three days? One friendly follow-up</li>
+      </ul>
+      <a class="clink" href="https://squareup.com/appointments/book/170291A6Y98BN" target="_blank" rel="noopener">Book on Square →</a>
+    </div>
+    <div class="mapcard">
+      <span class="mnum">A5</span>
+      <h3>The Receipt</h3>
+      <ul>
+        <li>Payment runs through Square, right at the chair</li>
+        <li>Receipt sent before you stand up</li>
+        <li>Next-cut reminder set before you walk out</li>
+      </ul>
+    </div>
+    <div class="mapcard">
+      <span class="mnum">A6</span>
+      <h3>The Word</h3>
+      <ul>
+        <li>Happy clients get the review ask the next day</li>
+        <li>Not happy? It reaches Paul privately first</li>
+        <li>Never a public surprise — Paul hears it from you</li>
+      </ul>
+      <a class="clink" href="tel:+18066797920">Call Paul →</a>
+    </div>
+    <div class="mapcard">
+      <span class="mnum">A7</span>
+      <h3>Shop Ops</h3>
+      <ul>
+        <li>Blades, towels and enhancement stock, all tracked</li>
+        <li>Laundry counted — clean towels always ready</li>
+        <li>The chair never waits on supplies</li>
+      </ul>
+    </div>
+  </div>
+  <div class="morning">
+    <div>
+      <span class="mnum">AM</span>
+      <h3>Paul's Morning Page</h3>
+      <p class="mp">One text, every morning, before the first cut — the whole day on one page.</p>
+    </div>
+    <div class="mitems">
+      <div class="mitem"><b>Who's Booked</b><span>Today's chair time, in order.</span></div>
+      <div class="mitem"><b>Who's Due</b><span>Clients ready for a rebook nudge.</span></div>
+      <div class="mitem"><b>What Was Missed</b><span>Yesterday's gaps and no-shows, flagged.</span></div>
+    </div>
+  </div>
+</section>
+
 <div class="bandphoto slot" data-slot="band-interior" aria-hidden="true">
   <div class="slot-art">
     <svg viewBox="0 0 1280 260" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
@@ -843,7 +962,7 @@
     <div class="chatava">P</div>
     <div>
       <div class="ct">Paul Coone</div>
-      <div class="cs"><i></i> Shop assistant · replies instantly</div>
+      <div class="cs"><i></i> Front desk · replies instantly</div>
     </div>
     <button class="chatx" id="chatClose" aria-label="Close chat">&times;</button>
   </div>
@@ -852,7 +971,10 @@
     <button class="chip hot" data-q="How do I book an appointment?">Book an appointment</button>
     <button class="chip" data-q="How much is a haircut?">Prices</button>
     <button class="chip" data-q="What are your hours and where are you located?">Hours &amp; location</button>
+    <button class="chip" data-q="What's included in the $45 session?">What's in the session?</button>
     <button class="chip" data-q="Do you do fades?">Fades</button>
+    <button class="chip" data-q="What happens if I miss my appointment?">Missed appointment</button>
+    <button class="chip" data-q="Can you remind me when I'm due for a fresh cut?">Rebook reminders</button>
     <button class="chip" data-q="How do I contact Paul?">Contact Paul</button>
   </div>
   <form class="chatin" id="chatForm">
@@ -895,6 +1017,13 @@
     services: '<p>The main service is the <strong>Haircut / Hot Towel / Hair Enhancement</strong> session — $45, about 1 hour: a precision cut built on Paul\'s fade work, a hot towel finish, and hair enhancement. Beard shaping and detail line-ups are part of Paul\'s chair work too.</p>' + cta,
     paul: '<p><strong>Paul Coone</strong> is a solo barber in Amarillo, TX. One chair, one barber — every appointment is Paul himself, start to finish.</p>' + cta,
     walkin: '<p>Booking ahead on Square is the sure way to lock in your time — Paul runs a one-chair shop, so slots are his alone. For same-day questions, call the shop:</p>' + cta,
+    frontdesk: '<p>Paul runs a one-chair shop, so when he\'s mid-cut — or the shop is closed — the <strong>front desk</strong> picks up: that\'s this chat, plus texts and Instagram DMs. It answers the everyday questions, checks Square for open times, sends you the booking link, and confirms your appointment by text.</p><p>Try it right here — ask me the hours, or grab a slot:</p>' + cta,
+    rebook: '<p>A fade grows out in weeks, not months — so Paul\'s <strong>rebook system</strong> watches the calendar. When you\'re due for a fresh cut, you get a message with the booking link, and you can lock your next slot straight from the reply. No message yet? The chair is always open to book:</p>' + cta,
+    noshow: '<p>Life happens. If you miss your slot, you\'ll get a <strong>follow-up within the hour</strong> to get you rebooked — and your open slot gets offered to the waitlist, so the chair doesn\'t sit empty. Rebook in one tap:</p>' + cta,
+    waitlist: '<p>When a booked slot opens up — a cancellation or a no-show — it gets <strong>offered to the waitlist first</strong>, and it lands back on Square the moment it\'s free. Keep an eye on the booking page, or call the shop and Paul will tell you what\'s open:</p>' + cta,
+    plain: '<p>In plain words: you sit down, Paul cuts your hair — the fade work he\'s known for — then the <strong>hot towel</strong> finish, then <strong>hair enhancement</strong> so the lines come out sharp. One full hour, <strong>$45</strong> flat, booked on Square. That\'s the whole deal — no add-ons, no fine print.</p>' + cta,
+    payment: '<p>Payment runs through <strong>Square</strong>, right at the chair — Square closes the visit out, your <strong>receipt</strong> is sent, and your next-cut reminder is set before you leave. Anything payment-specific, Paul can confirm in the chair or by phone:</p>' + cta,
+    word: '<p>The day after your cut, you may get a short message asking how it went. Happy with it? That\'s your moment to spread the word. Not happy? It comes to <strong>Paul privately first</strong> — he\'d rather hear it from you and make it right than read about it somewhere public. Reach him here:</p>' + cta,
     greeting: '<p>Hey there — welcome to <strong>Paul Coone\'s</strong> barber shop in Amarillo. Ask me about the haircut service and price, shop hours, directions, or booking — or grab your slot right now:</p>' + cta,
     thanks: '<p>Anytime — that\'s what I\'m here for. When you\'re ready, your slot is one tap away:</p>' + cta,
     fallback: '<p>Good question — that one\'s best answered by Paul directly so you get the exact right info. Call the shop, or book a session and ask him in the chair:</p>' + cta
@@ -905,7 +1034,14 @@
   function answer(raw) {
     var t = ' ' + raw.toLowerCase().replace(/[^a-z0-9 ]/g, ' ') + ' ';
     if (has(t, [' price ', ' pricing ', ' cost ', ' how much ', ' charge ', ' rate ', ' rates ', ' fee ', ' fees '])) return ANSWERS.price;
+    if (has(t, [' rebook ', ' remind ', ' reminder ', ' reminders ', ' due ', ' grows out ', ' grow out ', ' fresh cut ', ' next cut ', ' book again '])) return ANSWERS.rebook;
+    if (has(t, [' miss ', ' missed ', ' no show ', ' noshow ', ' forgot ', ' reschedule ', ' cancel ', ' cancelled ', ' running late '])) return ANSWERS.noshow;
+    if (has(t, [' waitlist ', ' wait list ', ' waiting list ', ' opening ', ' openings '])) return ANSWERS.waitlist;
+    if (has(t, [' pay ', ' payment ', ' payments ', ' receipt ', ' cash ', ' card '])) return ANSWERS.payment;
     if (has(t, [' book ', ' booking ', ' appointment ', ' schedule ', ' reserve ', ' slot ', ' square ', ' sign up ', ' get started '])) return ANSWERS.book;
+    if (has(t, [' front desk ', ' after hours ', ' voicemail ', ' nobody answers ', ' no one answers ', ' leave a message ', ' at night ', ' who answers '])) return ANSWERS.frontdesk;
+    if (has(t, [' included ', ' include ', ' plain ', ' explain ', ' what do i get ', ' breakdown '])) return ANSWERS.plain;
+    if (has(t, [' review ', ' reviews ', ' feedback ', ' unhappy ', ' complaint ', ' not happy '])) return ANSWERS.word;
     if (has(t, [' hour ', ' hours ', ' open ', ' close ', ' closed ', ' when ', ' sunday ', ' monday ', ' tuesday ', ' wednesday ', ' thursday ', ' friday ', ' saturday ', ' weekend '])) return ANSWERS.hours;
     if (has(t, [' where ', ' address ', ' located ', ' location ', ' directions ', ' map ', ' amarillo ', ' olsen ', ' drive ', ' near me '])) return ANSWERS.location;
     if (has(t, [' phone ', ' call ', ' number ', ' contact ', ' email ', ' reach ', ' talk ', ' speak ', ' human '])) return ANSWERS.contact;
@@ -954,7 +1090,7 @@
     fab.setAttribute('aria-expanded', 'true');
     if (!greeted) {
       greeted = true;
-      botReply('<p>Hi there — welcome to <strong>Paul Coone\'s</strong> barber shop! I\'m the shop\'s assistant. Ask me about the haircut service, hours, directions, or booking — or tell me what you need and I\'ll point you to the chair.</p>');
+      botReply('<p>Hi there — welcome to <strong>Paul Coone\'s</strong> barber shop! I\'m the shop\'s front desk — I answer here when Paul\'s mid-cut or the shop is closed. Ask me about the haircut service, hours, directions, booking, or rebook reminders — or tell me what you need and I\'ll point you to the chair.</p>');
     }
     setTimeout(function () { input.focus(); }, 80);
   }
@@ -981,6 +1117,11 @@
   var chips = document.querySelectorAll('#chatChips .chip');
   for (var i = 0; i < chips.length; i++) {
     chips[i].addEventListener('click', function () { send(this.getAttribute('data-q')); });
+  }
+  /* "Try the front desk" buttons in the System section open this chat. */
+  var openers = document.querySelectorAll('.openchat');
+  for (var j = 0; j < openers.length; j++) {
+    openers[j].addEventListener('click', function () { openChat(); });
   }
 })();
 </script>
